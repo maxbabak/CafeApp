@@ -1,0 +1,18 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Remove="DTOs\Outputs\**" />
+    <Compile Remove="Exceptions\**" />
+    <EmbeddedResource Remove="DTOs\Outputs\**" />
+    <EmbeddedResource Remove="Exceptions\**" />
+    <None Remove="DTOs\Outputs\**" />
+    <None Remove="Exceptions\**" />
+  </ItemGroup>
+
+</Project>
